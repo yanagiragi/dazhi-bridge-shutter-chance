@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T22:00:04.727Z",
-  "collectorLastSuccessAt": "2026-12-03T12:59:52.827Z",
-  "collectorStatus": "outside_schedule",
+  "generatedAt": "2026-12-03T22:30:05.057Z",
+  "collectorLastSuccessAt": "2026-12-03T22:30:02.414Z",
+  "collectorStatus": "active",
   "activeWindow": {
     "start": "06:30",
     "end": "21:00",
@@ -14,7 +14,7 @@
       "7": {
         "requestedDays": 7,
         "observedFrom": "2026-11-28",
-        "observedTo": "2026-12-03",
+        "observedTo": "2026-12-04",
         "totals": {
           "westbound": 22,
           "eastbound": 374,
@@ -25,10 +25,21 @@
         },
         "opportunityDays": {
           "westbound": 2,
-          "observed": 6,
-          "percentage": 33.3
+          "observed": 7,
+          "percentage": 28.6
         },
         "daily": [
+          {
+            "date": "2026-12-04",
+            "westbound": 0,
+            "eastbound": 0,
+            "unknown": 0,
+            "successfulRequests": 1,
+            "failedRequests": 0,
+            "total": 0,
+            "directional": 0,
+            "westboundPercentage": null
+          },
           {
             "date": "2026-12-03",
             "westbound": 0,
@@ -104,7 +115,7 @@
             "westbound": 0,
             "eastbound": 18,
             "unknown": 0,
-            "successfulRequests": 360,
+            "successfulRequests": 361,
             "failedRequests": 0,
             "total": 18,
             "directional": 18,
@@ -297,7 +308,7 @@
       "30": {
         "requestedDays": 30,
         "observedFrom": "2026-11-05",
-        "observedTo": "2026-12-03",
+        "observedTo": "2026-12-04",
         "totals": {
           "westbound": 57,
           "eastbound": 1873,
@@ -308,10 +319,21 @@
         },
         "opportunityDays": {
           "westbound": 8,
-          "observed": 29,
-          "percentage": 27.6
+          "observed": 30,
+          "percentage": 26.7
         },
         "daily": [
+          {
+            "date": "2026-12-04",
+            "westbound": 0,
+            "eastbound": 0,
+            "unknown": 0,
+            "successfulRequests": 1,
+            "failedRequests": 0,
+            "total": 0,
+            "directional": 0,
+            "westboundPercentage": null
+          },
           {
             "date": "2026-12-03",
             "westbound": 0,
@@ -640,7 +662,7 @@
             "westbound": 0,
             "eastbound": 83,
             "unknown": 0,
-            "successfulRequests": 1735,
+            "successfulRequests": 1736,
             "failedRequests": 6,
             "total": 83,
             "directional": 83,
@@ -833,7 +855,7 @@
       "all": {
         "requestedDays": null,
         "observedFrom": "2026-09-19",
-        "observedTo": "2026-12-03",
+        "observedTo": "2026-12-04",
         "totals": {
           "westbound": 291,
           "eastbound": 4987,
@@ -844,10 +866,21 @@
         },
         "opportunityDays": {
           "westbound": 20,
-          "observed": 76,
-          "percentage": 26.3
+          "observed": 77,
+          "percentage": 26
         },
         "daily": [
+          {
+            "date": "2026-12-04",
+            "westbound": 0,
+            "eastbound": 0,
+            "unknown": 0,
+            "successfulRequests": 1,
+            "failedRequests": 0,
+            "total": 0,
+            "directional": 0,
+            "westboundPercentage": null
+          },
           {
             "date": "2026-12-03",
             "westbound": 0,
@@ -1693,7 +1726,7 @@
             "westbound": 0,
             "eastbound": 214,
             "unknown": 0,
-            "successfulRequests": 4255,
+            "successfulRequests": 4256,
             "failedRequests": 6,
             "total": 214,
             "directional": 214,
@@ -1885,22 +1918,22 @@
       }
     }
   },
-  "nextCollectionAt": "2026-12-03T22:30:00.000Z",
+  "nextCollectionAt": null,
   "provider": "adsbfi",
   "advice": {
     "date": "2026-12-04",
     "timezone": "Asia/Taipei",
-    "freshness": "outside_schedule",
+    "freshness": "fresh",
     "recommendation": "insufficient-data",
     "confidence": "insufficient",
     "reason": "The collector is not fresh or has no departure data today",
-    "lastSuccessAt": "2026-12-03T12:59:52.827Z",
+    "lastSuccessAt": "2026-12-03T22:30:02.414Z",
     "collectionSchedule": {
       "timezone": "Asia/Taipei",
       "start": "06:30",
       "end": "21:00",
       "date": "2026-12-04",
-      "nextStartAt": "2026-12-03T22:30:00.000Z"
+      "nextStartAt": null
     },
     "today": {
       "total": 0,
