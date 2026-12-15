@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T02:30:04.364Z",
-  "collectorLastSuccessAt": "2026-12-15T02:29:43.536Z",
+  "generatedAt": "2026-12-15T03:00:05.018Z",
+  "collectorLastSuccessAt": "2026-12-15T02:59:43.867Z",
   "collectorStatus": "active",
   "activeWindow": {
     "start": "06:30",
@@ -17,10 +17,10 @@
         "observedTo": "2026-12-15",
         "totals": {
           "westbound": 8,
-          "eastbound": 392,
+          "eastbound": 396,
           "unknown": 0,
-          "total": 400,
-          "directional": 400,
+          "total": 404,
+          "directional": 404,
           "westboundPercentage": 2
         },
         "opportunityDays": {
@@ -32,12 +32,12 @@
           {
             "date": "2026-12-15",
             "westbound": 0,
-            "eastbound": 17,
+            "eastbound": 21,
             "unknown": 0,
-            "successfulRequests": 480,
+            "successfulRequests": 540,
             "failedRequests": 0,
-            "total": 17,
-            "directional": 17,
+            "total": 21,
+            "directional": 21,
             "westboundPercentage": 0
           },
           {
@@ -165,12 +165,12 @@
             "start": "10:00",
             "end": "11:00",
             "westbound": 0,
-            "eastbound": 31,
+            "eastbound": 35,
             "unknown": 0,
-            "successfulRequests": 777,
+            "successfulRequests": 837,
             "failedRequests": 3,
-            "total": 31,
-            "directional": 31,
+            "total": 35,
+            "directional": 35,
             "westboundPercentage": 0
           },
           {
@@ -311,10 +311,10 @@
         "observedTo": "2026-12-15",
         "totals": {
           "westbound": 53,
-          "eastbound": 1860,
+          "eastbound": 1864,
           "unknown": 0,
-          "total": 1913,
-          "directional": 1913,
+          "total": 1917,
+          "directional": 1917,
           "westboundPercentage": 2.8
         },
         "opportunityDays": {
@@ -326,12 +326,12 @@
           {
             "date": "2026-12-15",
             "westbound": 0,
-            "eastbound": 17,
+            "eastbound": 21,
             "unknown": 0,
-            "successfulRequests": 480,
+            "successfulRequests": 540,
             "failedRequests": 0,
-            "total": 17,
-            "directional": 17,
+            "total": 21,
+            "directional": 21,
             "westboundPercentage": 0
           },
           {
@@ -712,12 +712,12 @@
             "start": "10:00",
             "end": "11:00",
             "westbound": 1,
-            "eastbound": 141,
+            "eastbound": 145,
             "unknown": 0,
-            "successfulRequests": 3537,
+            "successfulRequests": 3597,
             "failedRequests": 3,
-            "total": 142,
-            "directional": 142,
+            "total": 146,
+            "directional": 146,
             "westboundPercentage": 0.7
           },
           {
@@ -858,10 +858,10 @@
         "observedTo": "2026-12-15",
         "totals": {
           "westbound": 299,
-          "eastbound": 5689,
+          "eastbound": 5693,
           "unknown": 0,
-          "total": 5988,
-          "directional": 5988,
+          "total": 5992,
+          "directional": 5992,
           "westboundPercentage": 5
         },
         "opportunityDays": {
@@ -873,12 +873,12 @@
           {
             "date": "2026-12-15",
             "westbound": 0,
-            "eastbound": 17,
+            "eastbound": 21,
             "unknown": 0,
-            "successfulRequests": 480,
+            "successfulRequests": 540,
             "failedRequests": 0,
-            "total": 17,
-            "directional": 17,
+            "total": 21,
+            "directional": 21,
             "westboundPercentage": 0
           },
           {
@@ -1897,13 +1897,13 @@
             "start": "10:00",
             "end": "11:00",
             "westbound": 23,
-            "eastbound": 399,
+            "eastbound": 403,
             "unknown": 0,
-            "successfulRequests": 9888,
+            "successfulRequests": 9948,
             "failedRequests": 14,
-            "total": 422,
-            "directional": 422,
-            "westboundPercentage": 5.5
+            "total": 426,
+            "directional": 426,
+            "westboundPercentage": 5.4
           },
           {
             "hour": 11,
@@ -2048,7 +2048,7 @@
     "recommendation": "low-opportunity",
     "confidence": "low",
     "reason": "The latest departure was not westbound or there is only one directional sample",
-    "lastSuccessAt": "2026-12-15T02:29:43.536Z",
+    "lastSuccessAt": "2026-12-15T02:59:43.867Z",
     "collectionSchedule": {
       "timezone": "Asia/Taipei",
       "start": "06:30",
@@ -2057,12 +2057,92 @@
       "nextStartAt": null
     },
     "today": {
-      "total": 17,
-      "eastbound": 17,
+      "total": 21,
+      "eastbound": 21,
       "westbound": 0,
       "unknown": 0
     },
     "recentDepartures": [
+      {
+        "callsign": "UIA8811",
+        "detected_at": "2026-12-15T02:55:43.480Z",
+        "direction": "eastbound",
+        "runway_estimate": "10",
+        "detection_confidence": "high",
+        "source": "adsbfi",
+        "details": {
+          "observed_from": "2026-12-15T02:55:43.480Z",
+          "observed_to": "2026-12-15T02:57:13.499Z",
+          "samples": 4,
+          "direction_samples": 4,
+          "initial_altitude": 381,
+          "maximum_altitude": 1249.68,
+          "altitude_gain": 868.6800000000001,
+          "median_vertical_rate": 9.42848,
+          "longitude_delta": 0.06757799999999747,
+          "movement": "climbing"
+        }
+      },
+      {
+        "callsign": "MDA7901",
+        "detected_at": "2026-12-15T02:41:13.314Z",
+        "direction": "eastbound",
+        "runway_estimate": "10",
+        "detection_confidence": "high",
+        "source": "adsbfi",
+        "details": {
+          "observed_from": "2026-12-15T02:41:13.314Z",
+          "observed_to": "2026-12-15T02:42:43.354Z",
+          "samples": 4,
+          "direction_samples": 4,
+          "initial_altitude": 502.92,
+          "maximum_altitude": 1074.42,
+          "altitude_gain": 571.5,
+          "median_vertical_rate": 6.990080000000001,
+          "longitude_delta": 0.05250900000000058,
+          "movement": "climbing"
+        }
+      },
+      {
+        "callsign": "MDA1265",
+        "detected_at": "2026-12-15T02:36:43.254Z",
+        "direction": "eastbound",
+        "runway_estimate": "10",
+        "detection_confidence": "high",
+        "source": "adsbfi",
+        "details": {
+          "observed_from": "2026-12-15T02:36:43.254Z",
+          "observed_to": "2026-12-15T02:38:13.290Z",
+          "samples": 4,
+          "direction_samples": 3,
+          "initial_altitude": 304.8,
+          "maximum_altitude": 830.58,
+          "altitude_gain": 525.78,
+          "median_vertical_rate": 6.990080000000001,
+          "longitude_delta": 0.05381300000000522,
+          "movement": "climbing"
+        }
+      },
+      {
+        "callsign": "UIA8721",
+        "detected_at": "2026-12-15T02:30:13.185Z",
+        "direction": "eastbound",
+        "runway_estimate": "10",
+        "detection_confidence": "high",
+        "source": "adsbfi",
+        "details": {
+          "observed_from": "2026-12-15T02:30:13.185Z",
+          "observed_to": "2026-12-15T02:31:43.196Z",
+          "samples": 4,
+          "direction_samples": 4,
+          "initial_altitude": 365.76,
+          "maximum_altitude": 1074.42,
+          "altitude_gain": 708.6600000000001,
+          "median_vertical_rate": 9.10336,
+          "longitude_delta": 0.048574000000002115,
+          "movement": "climbing"
+        }
+      },
       {
         "callsign": "UIA8755",
         "detected_at": "2026-12-15T01:56:43.013Z",
@@ -2182,96 +2262,96 @@
           "longitude_delta": 0.04727499999999907,
           "movement": "climbing"
         }
-      },
-      {
-        "callsign": "MDA365",
-        "detected_at": "2026-12-15T00:32:12.102Z",
-        "direction": "eastbound",
-        "runway_estimate": "10",
-        "detection_confidence": "high",
-        "source": "adsbfi",
-        "details": {
-          "observed_from": "2026-12-15T00:32:12.102Z",
-          "observed_to": "2026-12-15T00:33:42.111Z",
-          "samples": 4,
-          "direction_samples": 4,
-          "initial_altitude": 441.96000000000004,
-          "maximum_altitude": 922.0200000000001,
-          "altitude_gain": 480.06000000000006,
-          "median_vertical_rate": 6.0147200000000005,
-          "longitude_delta": 0.05633399999999256,
-          "movement": "climbing"
-        }
-      },
-      {
-        "callsign": "MDA1263",
-        "detected_at": "2026-12-15T00:21:11.964Z",
-        "direction": "eastbound",
-        "runway_estimate": "10",
-        "detection_confidence": "high",
-        "source": "adsbfi",
-        "details": {
-          "observed_from": "2026-12-15T00:21:11.964Z",
-          "observed_to": "2026-12-15T00:22:41.979Z",
-          "samples": 4,
-          "direction_samples": 4,
-          "initial_altitude": 251.46,
-          "maximum_altitude": 800.1,
-          "altitude_gain": 548.64,
-          "median_vertical_rate": 7.640320000000001,
-          "longitude_delta": 0.05311799999999778,
-          "movement": "climbing"
-        }
-      },
-      {
-        "callsign": "UIA502",
-        "detected_at": "2026-12-14T23:54:41.703Z",
-        "direction": "eastbound",
-        "runway_estimate": "10",
-        "detection_confidence": "high",
-        "source": "adsbfi",
-        "details": {
-          "observed_from": "2026-12-14T23:54:41.703Z",
-          "observed_to": "2026-12-14T23:55:41.708Z",
-          "samples": 3,
-          "direction_samples": 3,
-          "initial_altitude": 350.52000000000004,
-          "maximum_altitude": 701.0400000000001,
-          "altitude_gain": 350.52000000000004,
-          "median_vertical_rate": 9.42848,
-          "longitude_delta": 0.05726300000000606,
-          "movement": "climbing"
-        }
-      },
-      {
-        "callsign": "MDA391",
-        "detected_at": "2026-12-14T23:48:11.674Z",
-        "direction": "eastbound",
-        "runway_estimate": "10",
-        "detection_confidence": "high",
-        "source": "adsbfi",
-        "details": {
-          "observed_from": "2026-12-14T23:48:11.674Z",
-          "observed_to": "2026-12-14T23:49:41.686Z",
-          "samples": 4,
-          "direction_samples": 4,
-          "initial_altitude": 487.68,
-          "maximum_altitude": 1188.72,
-          "altitude_gain": 701.04,
-          "median_vertical_rate": 7.80288,
-          "longitude_delta": 0.05719500000000721,
-          "movement": "climbing"
-        }
       }
     ]
   },
   "today": {
-    "total": 17,
-    "eastbound": 17,
+    "total": 21,
+    "eastbound": 21,
     "westbound": 0,
     "unknown": 0
   },
   "recentDepartures": [
+    {
+      "callsign": "UIA8811",
+      "detected_at": "2026-12-15T02:55:43.480Z",
+      "direction": "eastbound",
+      "runway_estimate": "10",
+      "detection_confidence": "high",
+      "source": "adsbfi",
+      "details": {
+        "observed_from": "2026-12-15T02:55:43.480Z",
+        "observed_to": "2026-12-15T02:57:13.499Z",
+        "samples": 4,
+        "direction_samples": 4,
+        "initial_altitude": 381,
+        "maximum_altitude": 1249.68,
+        "altitude_gain": 868.6800000000001,
+        "median_vertical_rate": 9.42848,
+        "longitude_delta": 0.06757799999999747,
+        "movement": "climbing"
+      }
+    },
+    {
+      "callsign": "MDA7901",
+      "detected_at": "2026-12-15T02:41:13.314Z",
+      "direction": "eastbound",
+      "runway_estimate": "10",
+      "detection_confidence": "high",
+      "source": "adsbfi",
+      "details": {
+        "observed_from": "2026-12-15T02:41:13.314Z",
+        "observed_to": "2026-12-15T02:42:43.354Z",
+        "samples": 4,
+        "direction_samples": 4,
+        "initial_altitude": 502.92,
+        "maximum_altitude": 1074.42,
+        "altitude_gain": 571.5,
+        "median_vertical_rate": 6.990080000000001,
+        "longitude_delta": 0.05250900000000058,
+        "movement": "climbing"
+      }
+    },
+    {
+      "callsign": "MDA1265",
+      "detected_at": "2026-12-15T02:36:43.254Z",
+      "direction": "eastbound",
+      "runway_estimate": "10",
+      "detection_confidence": "high",
+      "source": "adsbfi",
+      "details": {
+        "observed_from": "2026-12-15T02:36:43.254Z",
+        "observed_to": "2026-12-15T02:38:13.290Z",
+        "samples": 4,
+        "direction_samples": 3,
+        "initial_altitude": 304.8,
+        "maximum_altitude": 830.58,
+        "altitude_gain": 525.78,
+        "median_vertical_rate": 6.990080000000001,
+        "longitude_delta": 0.05381300000000522,
+        "movement": "climbing"
+      }
+    },
+    {
+      "callsign": "UIA8721",
+      "detected_at": "2026-12-15T02:30:13.185Z",
+      "direction": "eastbound",
+      "runway_estimate": "10",
+      "detection_confidence": "high",
+      "source": "adsbfi",
+      "details": {
+        "observed_from": "2026-12-15T02:30:13.185Z",
+        "observed_to": "2026-12-15T02:31:43.196Z",
+        "samples": 4,
+        "direction_samples": 4,
+        "initial_altitude": 365.76,
+        "maximum_altitude": 1074.42,
+        "altitude_gain": 708.6600000000001,
+        "median_vertical_rate": 9.10336,
+        "longitude_delta": 0.048574000000002115,
+        "movement": "climbing"
+      }
+    },
     {
       "callsign": "UIA8755",
       "detected_at": "2026-12-15T01:56:43.013Z",
@@ -2389,86 +2469,6 @@
         "altitude_gain": 685.8,
         "median_vertical_rate": 8.29056,
         "longitude_delta": 0.04727499999999907,
-        "movement": "climbing"
-      }
-    },
-    {
-      "callsign": "MDA365",
-      "detected_at": "2026-12-15T00:32:12.102Z",
-      "direction": "eastbound",
-      "runway_estimate": "10",
-      "detection_confidence": "high",
-      "source": "adsbfi",
-      "details": {
-        "observed_from": "2026-12-15T00:32:12.102Z",
-        "observed_to": "2026-12-15T00:33:42.111Z",
-        "samples": 4,
-        "direction_samples": 4,
-        "initial_altitude": 441.96000000000004,
-        "maximum_altitude": 922.0200000000001,
-        "altitude_gain": 480.06000000000006,
-        "median_vertical_rate": 6.0147200000000005,
-        "longitude_delta": 0.05633399999999256,
-        "movement": "climbing"
-      }
-    },
-    {
-      "callsign": "MDA1263",
-      "detected_at": "2026-12-15T00:21:11.964Z",
-      "direction": "eastbound",
-      "runway_estimate": "10",
-      "detection_confidence": "high",
-      "source": "adsbfi",
-      "details": {
-        "observed_from": "2026-12-15T00:21:11.964Z",
-        "observed_to": "2026-12-15T00:22:41.979Z",
-        "samples": 4,
-        "direction_samples": 4,
-        "initial_altitude": 251.46,
-        "maximum_altitude": 800.1,
-        "altitude_gain": 548.64,
-        "median_vertical_rate": 7.640320000000001,
-        "longitude_delta": 0.05311799999999778,
-        "movement": "climbing"
-      }
-    },
-    {
-      "callsign": "UIA502",
-      "detected_at": "2026-12-14T23:54:41.703Z",
-      "direction": "eastbound",
-      "runway_estimate": "10",
-      "detection_confidence": "high",
-      "source": "adsbfi",
-      "details": {
-        "observed_from": "2026-12-14T23:54:41.703Z",
-        "observed_to": "2026-12-14T23:55:41.708Z",
-        "samples": 3,
-        "direction_samples": 3,
-        "initial_altitude": 350.52000000000004,
-        "maximum_altitude": 701.0400000000001,
-        "altitude_gain": 350.52000000000004,
-        "median_vertical_rate": 9.42848,
-        "longitude_delta": 0.05726300000000606,
-        "movement": "climbing"
-      }
-    },
-    {
-      "callsign": "MDA391",
-      "detected_at": "2026-12-14T23:48:11.674Z",
-      "direction": "eastbound",
-      "runway_estimate": "10",
-      "detection_confidence": "high",
-      "source": "adsbfi",
-      "details": {
-        "observed_from": "2026-12-14T23:48:11.674Z",
-        "observed_to": "2026-12-14T23:49:41.686Z",
-        "samples": 4,
-        "direction_samples": 4,
-        "initial_altitude": 487.68,
-        "maximum_altitude": 1188.72,
-        "altitude_gain": 701.04,
-        "median_vertical_rate": 7.80288,
-        "longitude_delta": 0.05719500000000721,
         "movement": "climbing"
       }
     }
